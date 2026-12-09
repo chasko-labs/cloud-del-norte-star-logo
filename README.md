@@ -1,5 +1,7 @@
 # Cloud Del Norte Star Logo — Clean Transparent Asset
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## what this is
 
 production-ready transparent PNG of the CDN star logo, derived from the canonical VTracer SVG via geometry-preserving fill-remap. silhouette is byte-faithful to the 353-path canonical source; only the 336 banded fills are collapsed into clean color roles
@@ -16,13 +18,13 @@ canonical mark: `cloud-del-norte-website/lib/brand/logo.svg` (VTracer 0.6.12 tra
 4. compute per-path brightness: `0.299*R + 0.587*G + 0.114*B`
 5. remap fills into 5 clean color roles by brightness bucket:
 
-| brightness range | target color | role |
-|---|---|---|
-| 230+ | `#ffffff` | white outline, sparkles |
-| 195–229 | `#d7c7ee` | lavender transition |
-| 80–194 | `#9060f0` | violet accents, bulbs |
-| 50–79 | `#5a1f8a` | purple lattice |
-| 0–49 | `#2a0e5c` | deep purple core |
+| brightness range | target color | role                    |
+| ---------------- | ------------ | ----------------------- |
+| 230+             | `#ffffff`    | white outline, sparkles |
+| 195–229          | `#d7c7ee`    | lavender transition     |
+| 80–194           | `#9060f0`    | violet accents, bulbs   |
+| 50–79            | `#5a1f8a`    | purple lattice          |
+| 0–49             | `#2a0e5c`    | deep purple core        |
 
 6. render via `rsvg-convert -w 1024 -h 1024` to PNG-24 with alpha
 
