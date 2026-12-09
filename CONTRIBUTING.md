@@ -77,9 +77,9 @@ the same in every repo, for people and agents:
 
 ## commands for this repo
 
-- deploy script (run only when the task says deploy): `scripts/publish.sh` (README.md:37)
+- script that may change a live system (run it only when the task asks for that change): `scripts/publish.sh` (README.md:37)
 - documented in the README, run it when the task needs it: `scripts/render.sh              — re-render from SVG` (README.md:36)
-- deploy step in the README, run it only when the task says deploy: `scripts/publish.sh             — upload to S3 dev preview` (README.md:37)
+- may change a live system, documented in the README; run it only when the task asks for that change: `scripts/publish.sh             — upload to S3 dev preview` (README.md:37)
 - the README and other docs in this repo may name more commands than this list. read the section that matches the task before running one
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
